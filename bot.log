@@ -1,0 +1,27 @@
+2025-10-02 12:21:50,109 - TradingBot - INFO - Running test suite in demo mode - no API calls will be made
+2025-10-02 12:21:50,109 - TradingBot - INFO - === BINANCE TRADING BOT TEST SUITE START ===
+2025-10-02 12:21:50,109 - TradingBot - INFO - Test started at: 2025-10-02 12:21:50.109033
+2025-10-02 12:21:50,109 - TradingBot - INFO - API Request - Method: POST, Endpoint: /fapi/v1/order, Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01'}
+2025-10-02 12:21:50,610 - TradingBot - INFO - API Response - Status: 200, Data: Order placed successfully - ID: 1759387910001...
+2025-10-02 12:21:50,610 - TradingBot - INFO - ORDER EXECUTION - Type: MARKET, Symbol: BTCUSDT, Side: BUY, Quantity: 0.01, Order ID: 1759387910001, Status: FILLED
+2025-10-02 12:21:50,610 - TradingBot - INFO - API Request - Method: POST, Endpoint: /fapi/v1/order, Params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.5', 'price': '3200.0'}
+2025-10-02 12:21:51,111 - TradingBot - INFO - API Response - Status: 200, Data: Order placed successfully - ID: 1759387911002...
+2025-10-02 12:21:51,111 - TradingBot - INFO - ORDER EXECUTION - Type: LIMIT, Symbol: ETHUSDT, Side: SELL, Quantity: 0.5, Price: 3200.0, Order ID: 1759387911002, Status: NEW
+2025-10-02 12:21:51,111 - TradingBot - INFO - API Request - Method: POST, Endpoint: /fapi/v1/order, Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_LIMIT', 'quantity': '0.01', 'price': '44000.0'}
+2025-10-02 12:21:51,613 - TradingBot - INFO - API Response - Status: 200, Data: Order placed successfully - ID: 1759387911003...
+2025-10-02 12:21:51,614 - TradingBot - INFO - ORDER EXECUTION - Type: STOP_LIMIT, Symbol: BTCUSDT, Side: SELL, Quantity: 0.01, Price: 44000.0, Order ID: 1759387911003, Status: NEW
+2025-10-02 12:21:51,614 - TradingBot - INFO - API Request - Method: POST, Endpoint: /fapi/v1/order, Params: {'symbol': 'ADAUSDT', 'side': 'BUY', 'type': 'OCO', 'quantity': '100', 'price': '1.2'}
+2025-10-02 12:21:52,115 - TradingBot - INFO - API Response - Status: 200, Data: Order placed successfully - ID: 1759387912004...
+2025-10-02 12:21:52,115 - TradingBot - INFO - ORDER EXECUTION - Type: OCO, Symbol: ADAUSDT, Side: BUY, Quantity: 100, Price: 1.2, Order ID: 1759387912004, Status: NEW
+2025-10-02 12:21:52,115 - TradingBot - INFO - API Request - Method: POST, Endpoint: /fapi/v1/order, Params: {'symbol': 'SOLUSDT', 'side': 'BUY', 'type': 'TWAP', 'quantity': '10'}
+2025-10-02 12:21:52,617 - TradingBot - INFO - API Response - Status: 200, Data: Order placed successfully - ID: 1759387912005...
+2025-10-02 12:21:52,617 - TradingBot - INFO - ORDER EXECUTION - Type: TWAP, Symbol: SOLUSDT, Side: BUY, Quantity: 10, Order ID: 1759387912005, Status: NEW
+2025-10-02 12:21:52,617 - TradingBot - INFO - API Request - Method: POST, Endpoint: /fapi/v1/order, Params: {'symbol': 'BNBUSDT', 'side': 'BOTH', 'type': 'GRID', 'quantity': '5', 'price': '500.0'}
+2025-10-02 12:21:53,119 - TradingBot - INFO - API Response - Status: 200, Data: Order placed successfully - ID: 1759387913006...
+2025-10-02 12:21:53,119 - TradingBot - INFO - ORDER EXECUTION - Type: GRID, Symbol: BNBUSDT, Side: BOTH, Quantity: 5, Price: 500.0, Order ID: 1759387913006, Status: NEW
+2025-10-02 12:21:53,119 - TradingBot - ERROR - ERROR - ValidationError: Invalid symbol format: INVALID_SYMBOL
+2025-10-02 12:21:53,119 - TradingBot - ERROR - ERROR - APIError: Insufficient balance for order execution
+2025-10-02 12:21:53,119 - TradingBot - ERROR - ERROR - NetworkError: Connection timeout - retrying...
+2025-10-02 12:21:53,119 - TradingBot - INFO - === BINANCE TRADING BOT TEST SUITE COMPLETED ===
+2025-10-02 12:21:53,119 - TradingBot - INFO - Test completed at: 2025-10-02 12:21:53.119222
+2025-10-02 12:21:53,119 - TradingBot - INFO - All features tested successfully in demo mode
